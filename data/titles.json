@@ -706,5 +706,52 @@
     ],
     "publishedAt": "2026-12-01",
     "talelynxUrl": "https://talelynx.ai/chats/55405/info"
+  },
+  {
+    "id": "euphoria-eden",
+    "title": "危険な幹部たちに、夜まで仕えます。",
+    "tagline": "四人の危険な上司。仕事だけでは、終われない関係。",
+    "story": "紫京・ノクス区。慈善事業で知られるグランツ財団の本部で、あなたを待っていたのは犯罪組織《EDEN》の幹部四人だった。今日から彼らを支える新任幹部補佐として働くあなたは、仕事を通じて街に広がる薬《Euphoria》の実態と、四人がそれぞれ抱える思惑を知っていく。",
+    "world": "紫と金のネオンが灯る湾岸歓楽特区《ノクス区》。一時の幸福をもたらす薬《Euphoria》が、愛情と依存の境目を曖昧にしていく。",
+    "relationship": "四人の幹部と、その仕事を横断して支えるあなた。日々の会話や事件を通じて、それぞれとの距離が変わっていく。",
+    "genres": [
+      "現代・裏社会"
+    ],
+    "relationships": [
+      "上司と部下"
+    ],
+    "series": "EUPHORIA",
+    "status": "published",
+    "rating": "r18",
+    "showTalelynxLink": true,
+    "cover": "covers/euphoria-eden.webp",
+    "characters": [
+      {
+        "id": "abel",
+        "name": "アベル・グランツ",
+        "profile": "38歳／189cm／EDEN首領・グランツ財団代表理事",
+        "introduction": "穏やかな微笑みで、相手が何を望むのかを探る。誰かを幸せにしたいという理想と、EDENの決断に伴う犠牲を抱えている。"
+      },
+      {
+        "id": "ivan",
+        "name": "イヴァン・クロード",
+        "profile": "29歳／186cm／No.2・組織運営",
+        "introduction": "組織の実務を取り仕切る現実主義者。新人の仕事ぶりを冷静に見極める彼が、いつしかあなたのために時間を空けるようになる。"
+      },
+      {
+        "id": "valen",
+        "name": "ヴァレン・クロイス",
+        "profile": "31歳／190cm／No.3・執行担当",
+        "introduction": "口数は少なく、気遣いは行動に出る。現場を共にするうちに、少しずつあなたを信頼するようになる。"
+      },
+      {
+        "id": "rui",
+        "name": "雪城ルイ",
+        "profile": "27歳／184cm／諜報・内部監察",
+        "introduction": "軽口を叩きながら、相手の言葉の裏を読む。駆け引きが通じない相手ほど気になるが、自分の本心を見抜かれることには弱い。"
+      }
+    ],
+    "publishedAt": "2026-12-03",
+    "talelynxUrl": "https://talelynx.ai/chats/56379/info"
   }
 ]
