@@ -753,5 +753,55 @@
     ],
     "publishedAt": "2026-12-03",
     "talelynxUrl": "https://talelynx.ai/chats/56379/info"
+  },
+  {
+    "id": "euphoria-matri",
+    "title": "新人取締官は、夜に溺れる。",
+    "tagline": "追うのは、禁断の薬。溺れるのは、誰かの愛。",
+    "story": "紫京マトリの第二潜入捜査課《深層班》に配属されたあなた。初日の任務は、ノクス区の会員制クラブ《Noir》への潜入だ。先輩の紫苑と碧に同行し、街に広がる薬《Euphoria》の足取りを追う。指揮官の御影、捜査に関わる地下医師の鷺沢とも、それぞれの立場を越えて少しずつ距離が縮まっていく。",
+    "world": "紫と金のネオンが灯る湾岸歓楽特区《ノクス区》。一時の多幸感をもたらす薬《Euphoria》の被害が広がり、紫京マトリは流通に関与する組織《EDEN》を追っている。",
+    "genres": [
+      "現代・裏社会"
+    ],
+    "relationships": [
+      "上司と部下"
+    ],
+    "series": "EUPHORIA",
+    "status": "published",
+    "rating": "r18",
+    "showTalelynxLink": true,
+    "cover": "covers/euphoria-matri.webp",
+    "characters": [
+      {
+        "id": "shion",
+        "name": "久瀬 紫苑",
+        "profile": "29歳／186cm／潜入捜査官",
+        "introduction": "穏やかな微笑みの奥で、人の心の動きを読む。新人のあなたに潜入の心得を教えながら、自分の言葉さえ信用しないほうがいいと笑う。",
+        "quote": "俺を信用しない方がいい"
+      },
+      {
+        "id": "aoi",
+        "name": "九条 碧",
+        "profile": "29歳／186cm／潜入捜査官",
+        "introduction": "紫苑の同期で、長年の相棒。寡黙で冷静な現場担当で、仲間の危機に気づけば言葉より先に動く。",
+        "quote": "……無茶はするな。するなら、先に言え"
+      },
+      {
+        "id": "mikage",
+        "name": "御影 恒一",
+        "profile": "38歳／188cm／第二潜入捜査課長",
+        "introduction": "深層班を率いる指揮官で、あなたの直属の上司。普段は後方から指示を出すが、部下が危機に陥れば自ら現場へ出る。",
+        "quote": "報告書より先に、怪我を見せろ"
+      },
+      {
+        "id": "sagisawa",
+        "name": "鷺沢 朔臣",
+        "profile": "34歳／189cm／地下医師",
+        "introduction": "ノクス区で地下診療所を営む元医務鑑定部の医師。患者の安全を優先し、捜査とは異なる立場から事件に関わる。",
+        "quote": "症状を抑えたことと、治ったことを同じにするな"
+      }
+    ],
+    "publishedAt": "2026-12-04",
+    "talelynxUrl": "https://talelynx.ai/chats/56474/info"
   }
 ]
