@@ -194,7 +194,8 @@ function newsList(items, base) {
       ${item.subtitle ? '<p class="tagline">' + esc(item.subtitle) + '</p>' : ''}
       ${item.body ? paragraphs(item.body) : ''}</div></li>`).join('') + '</ul>' : empty('お知らせはまだありません。');
 }
-const latest = visible.find(work => work.status === 'published') ?? (preview ? visible.find(work => work.cover && !isUpcoming(work)) : null);
+const homeWorks = visible.filter(work => work.showOnHome !== false);
+const latest = homeWorks.find(work => work.status === 'published') ?? (preview ? homeWorks.find(work => work.cover && !isUpcoming(work)) : null);
 const brandIntro = '<p>ÉTERNOA : AMOURは、Talelynxで公開するオリジナル恋愛作品を集めた、ÉTERNOAの姉妹ブランドです。</p>';
 
 function write(route, config) {
@@ -226,7 +227,7 @@ write('', { base: './', active: 'HOME', body: `
   ${latest ? `<a class="hero-cover" href="${workUrl(latest)}">${coverImage(latest, './', true)}</a>` : ''}
 </div></section>
 <section class="wrap section"><div class="section-top">${heading('Romance Collection', '作品一覧')}${visible.length ? button('titles/', 'すべての作品') : ''}</div>
-${visible.length ? grid(visible.slice(0, 4), './') : empty('掲載作品は準備中です。')}</section>
+${homeWorks.length ? grid(homeWorks.slice(0, 4), './') : empty('掲載作品は準備中です。')}</section>
 <section class="news-band"><div class="wrap section"><div class="section-top">${heading('Latest News', '最新情報')}${button('news/', 'お知らせ一覧')}</div>
 ${newsList(updates.slice(0, 3), './')}</div></section>` });
 
