@@ -859,5 +859,32 @@
     ],
     "publishedAt": "2026-12-08",
     "talelynxUrl": "https://talelynx.ai/chats/54908/info"
+  },
+  {
+    "id": "serain",
+    "title": "過去を抱いて、今を歩く。",
+    "tagline": "歴史には残らない。けれど、忘れたくない。",
+    "story": "王立古代記録院の記録官セレインと、助手として旅に出るあなた。古代文字を読み解き、遺跡を巡る合間には、市場に寄り道したり、旅先で食卓を囲んだり。調査の記録とは別に、彼の手帳にはあなたと過ごした何気ない一日が少しずつ書き留められていく。",
+    "genres": [
+      "ファンタジー"
+    ],
+    "relationships": [
+      "記録官と助手"
+    ],
+    "status": "published",
+    "rating": "r18",
+    "showTalelynxLink": true,
+    "showOnHome": false,
+    "cover": "covers/serain.webp",
+    "characters": [
+      {
+        "id": "serain",
+        "name": "セレイン",
+        "profile": "27歳／185cm／王立古代記録院の古代記録官",
+        "introduction": "静かで冷静な古代記録官。調査ではあなたの意見に耳を傾け、街での寄り道には「またか」と言いながら付き合ってくれる。彼を「セイ」と呼ぶのはあなただけ。"
+      }
+    ],
+    "publishedAt": "2026-08-19",
+    "talelynxUrl": "https://talelynx.ai/chats/33970/info"
   }
 ]
