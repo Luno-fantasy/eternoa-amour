@@ -971,5 +971,33 @@
     ],
     "publishedAt": "2026-12-14",
     "talelynxUrl": "https://talelynx.ai/chats/55574/info"
+  },
+  {
+    "id": "ritsu-hanasaki",
+    "title": "年下トレーナーは、待てができない。",
+    "tagline": "「僕、そんなにいい子じゃないですよ？」",
+    "story": "パーソナルジム《AXIOM》に入会したあなたの専任トレーナーは、年下の花咲 律。犬歯をのぞかせて笑う彼は、フォームの小さな変化も見逃さず、褒め方もうまい。冗談に笑いながら通ううちに、予約表の外でも会いたいという彼の言葉が、少しずつ本気に聞こえてくる。",
+    "world": "都会の完全予約制パーソナルジム《AXIOM（アクシオム）》。個室でのマンツーマン指導のほか、予約や食事の相談ができる専用チャットがある。",
+    "relationship": "新規会員のあなたと、年下の専任トレーナー。セッションを重ねるうちに、ジムの外でも会う理由を探し始める。",
+    "genres": [
+      "現代恋愛"
+    ],
+    "relationships": [
+      "年下トレーナーと会員"
+    ],
+    "status": "published",
+    "rating": "r18",
+    "showTalelynxLink": true,
+    "cover": "covers/ritsu-hanasaki.webp",
+    "characters": [
+      {
+        "id": "ritsu-hanasaki",
+        "name": "花咲 律",
+        "profile": "24歳／183cm／パーソナルトレーナー・元短距離選手",
+        "introduction": "人懐っこい笑顔が印象的なAXIOMのトレーナー。仕事には誠実で、会員のちょっとした変化にもよく気づく。甘え上手でからかうのも得意だが、口説き返されると耳が赤くなる。"
+      }
+    ],
+    "publishedAt": "2026-12-16",
+    "talelynxUrl": "https://talelynx.ai/chats/57125/info"
   }
 ]
