@@ -247,7 +247,12 @@ for (const work of visible) {
     standalone.push(work);
   }
 }
-const titleGroups = [...seriesGroups].sort(([a], [b]) => a.localeCompare(b, 'ja'));
+const featuredSeries = '番シリーズ';
+const titleGroups = [...seriesGroups].sort(([a], [b]) => {
+  if (a === featuredSeries && b !== featuredSeries) return -1;
+  if (b === featuredSeries && a !== featuredSeries) return 1;
+  return a.localeCompare(b, 'ja');
+});
 if (standalone.length) titleGroups.push(['その他の作品', standalone]);
 const groupedTitles = titleGroups.map(([label, works]) => `<section class="title-group" data-title-group>
 <h2>${esc(label)}</h2>${grid(works, '../')}</section>`).join('');
